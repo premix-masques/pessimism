@@ -114,6 +114,34 @@ markdownlint '**/*.md'
 If markdownlint reports any issues, please fix them before submitting your pull request.
 
 ## Testing
+## Local Development Setup
+
+1. Clone the repository and install dependencies:
+    ```bash
+    git clone https://github.com/premix-masques/pessimism.git
+    cd pessimism
+    yarn install  # or npm install
+    ```
+
+2. Configure environment variables by copying the `.env.example` to `.env`:
+    ```bash
+    cp .env.example .env
+    ```
+
+3. Set up your local RPC URL and network name in `.env`, for example:
+    ```env
+    RPC_URL=http://localhost:8545
+    NETWORK_NAME=mainnet
+    ```
+
+4. Run the service locally:
+    ```bash
+    yarn dev  # or npm run dev
+    ```
+
+### Notes
+- Make sure you have an Ethereum-compatible node running if needed.
+- Update your `.env` with the appropriate RPC URL and network for local development.
 
 ### Unit Tests
 
